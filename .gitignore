@@ -2,6 +2,8 @@
 .env
 .env.*
 !.env.example
+appsettings.Local.json
+appsettings.*.Local.json
 
 # Logs e arquivos temporários
 *.log
@@ -22,17 +24,78 @@ desktop.ini
 # IDEs e editores
 .vscode/
 .idea/
+*.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 *.sublime-workspace
 *.sublime-project
 
-# Dependências e builds comuns (ajuste conforme a stack do projeto)
-node_modules/
-dist/
-build/
+# .NET / C#
+bin/
+obj/
 out/
+TestResults/
 coverage/
-__pycache__/
-*.py[cod]
-.venv/
-venv/
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+artifacts/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
 
+# SQL Server local
+*.mdf
+*.ldf
+*.ndf
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+*.iml
+*.ipr
+*.iws
+*.mode1v3
+*.mode2v3
+*.pbxuser
+*.perspectivev3
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
